@@ -78,7 +78,7 @@ Housing drawing: [cad/housing_drawing.png](cad/housing_drawing.png)
 
 ## Team
 
-Adib Saffarifard and Soheil Dehghani Firouzabadi, supervised by Dr. Mohsen Hamedi, Amirkabir University of Technology, 2025. All work was done jointly.
+Adib Saffarifard and Soheil Dehghani Firouzabadi — Product Design & Development course (Instructor: Dr. Mohsen Hamedi), University of Tehran, 2025. All work was done jointly.
 
 ## License
 
